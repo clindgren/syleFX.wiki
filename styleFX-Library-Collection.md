@@ -2,7 +2,7 @@
 ***
 
 # styleFX-KSH.lib
-## StyleFX is a kornshell library that allows formatting and color to standard terminal.
+## StyleFX is a kornshell library that allows formatting and color to stdOut.
 **Version:** 0.0.5
 
 **Shell:** KornShell 93 (KSH93)
